@@ -25,8 +25,6 @@ I’m passionate about **learning, solving problems, and developing real-world p
 
 ## 🧠 What I do
 
--   🏗️ High-scale systems
--   ☁️ Cloud management
 -   ⚡ Performance optimization
 -   🔐 Secure APIs & authentication
 -   🤖 Automation & integrations
