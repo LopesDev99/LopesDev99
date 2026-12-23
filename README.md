@@ -1,11 +1,10 @@
 # Hi 👋, I'm Guilherme Lopes
 
-🚀 **Junior Software Engineer | Python**  
+🚀 **Software Engineer | Python**  
 Brazil 🇧🇷
 
-I’m a **Junior Python Developer** focused on building practical solutions and improving my skills in **backend development**.
+I’m a **Full-Stack** dev focused on building practical solutions and improving my skills.
 <br>
-I work with **Python** and have experience with **SQL, AWS, and JavaScript**.
 
 I’m passionate about **learning, solving problems, and developing real-world projects** while continuously growing in the tech field.
 
